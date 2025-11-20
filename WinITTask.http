@@ -1,0 +1,6 @@
+@WinITTask_HostAddress = http://localhost:5211
+
+GET {{WinITTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

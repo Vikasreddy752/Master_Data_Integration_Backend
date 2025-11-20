@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinITTask", "WinITTask.csproj", "{BAA8D4ED-BCD1-4FCA-89FD-529761D0B814}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BAA8D4ED-BCD1-4FCA-89FD-529761D0B814}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAA8D4ED-BCD1-4FCA-89FD-529761D0B814}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAA8D4ED-BCD1-4FCA-89FD-529761D0B814}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAA8D4ED-BCD1-4FCA-89FD-529761D0B814}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7C1882E-908B-4865-9A56-1BCD9E7145AD}
+	EndGlobalSection
+EndGlobal
